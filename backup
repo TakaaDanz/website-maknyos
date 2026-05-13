@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakaroniNyoss - Pesan via WhatsApp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+     
+</head>
+
+<body>
+
+
+ <section class="home-page">
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#"><img src="IMG/logo.png" alt="">Maknyoss</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto me-3">
+              <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+              <div class="nav-icon">
+            <a href="#" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                <i class='bx bx-shopping-bag'></i><span class="cart-badge" id="cart-count">0</span>
+            </a>
+        </div>
+          </div>
+        </div>
+      </nav>
+
+
+    </div>
+    <div class="hero-section">
+            <div class="hero-text">
+              <h1>Cemilan Pedas <br> <span style="color: #FFC73F;">Maknyoss Makaroni Nyoss</span></h1>
+<p>Nikmati makaroni kering yang renyah dan makaroni basah yang gurih. <br> Rasa bumbu nendang bikin ketagihan!</p>
+
+               <div class="btn-product">
+                <button><span>Lihat Product</span></button>
+               </div>
+            </div>
+            <div class="hero-image">
+                <img src="IMG/thumbnail.png" alt="Hero Image">
+            </div>
+        </div>
+</section>
+
+<section class="added-product py-5" id="menu">
+    <div class="container">
+        <h2 class="display-5 fw-bold text-center mb-5">Menu Terbaru</h2>
+        <div class="row" id="product-grid">
+
+            <!-- PRODUK 1 -->
+            <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+                <div class="product-card p-3">
+                  <img id="img-MakaroniKering" src="IMG/makaroni-kering.jpg" class="img-fluid">
+
+                    <div class="card-content mt-2">
+                        <h3>Makaroni Kering</h3>
+                        
+              
+                        <!-- VARIAN -->
+                    <div class="custom-select" id="varian-MakaroniKering">
+    <div class="select-selected">
+        <span class="selected-text">Aida</span>
+        
+        <img src="https://cdn-icons-png.flaticon.com/512/32/32195.png" class="arrow-icon">
+    </div>
+
+   <div class="select-items">
+       <div data-value="Asin" data-img="IMG/ngehe-asin.jpg">Asin</div>
+        <div data-value="Aida" data-img="IMG/ngehe-aida.jpg">Aida</div>
+        <div data-value="Balado" data-img="IMG/ngehe-balado.jpg">Balado</div>
+        <div data-value="Jagung Manis" data-img="IMG/ngehe-jagung-manis.jpg">Jagung Manis</div>
+    <div data-value="Asin + Aida" data-img="IMG/ngehe-aida-asin.jpg">Asin + Aida</div> 
+        <div data-value="Aida + Balado" data-img="IMG/ngehe-balado-jagung-manis.jpg">Aida + Balado</div>
+        <div data-value="Aida + Jagung Manis" data-img="IMG/ngehe-jagung-aida.jpg">Aida + Jagung Manis</div>
+        <div data-value="Balado + Jagung Manis" data-img="IMG/ngehe-balado-jagung.png">Balado + Jagung Manis</div>
+           <div data-value="Balado + Asin" data-img="IMG/ngehe-balado-asin.jpg">Balado + Asin</div> 
+        <div data-value="Asin + Aida + Balado + Jagung Manis" data-img="IMG/ngehe-semua-rasa.jpg">Asin + Aida + Balado + Jagung Manis</div>
+    </div>
+</div>
+
+                        
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                        <p class="price">Rp. 8,000</p>
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="btn quantity-min" onclick="changeQty('Makaroni Kering', -1)">-</button>
+                                <span id="qty-Makaroni Kering" class="fw-bold" style="min-width:30px;text-align:center;">1</span>
+                                <button class="btn quantity-plus" onclick="changeQty('Makaroni Kering', 1)">+</button>
+                            </div>
+                        </div>
+                    
+                        <div class="d-grid gap-2 mt-3">
+                            <button class="btn btn-pesan" onclick="pesanSekarang('Makaroni Kering')">Pesan Sekarang</button>
+                            <button class="btn btn-keranjang" onclick="tambahKeranjang('Makaroni Kering')">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUK 2 -->
+            <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+                <div class="product-card p-3">
+                  <img id="img-MakaroniBasah" src="IMG/makaroni-basah.jpg" class="img-fluid">
+
+                    <div class="card-content mt-2">
+                        <h3>Makaroni Basah</h3>
+                      
+
+                   <div class="custom-select" id="varian-MakaroniBasah">
+    <div class="select-selected">
+        <span class="selected-text">Aida</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/32/32195.png" class="arrow-icon">
+    </div>
+
+   <div class="select-items">
+        <div data-value="Aida" data-img="IMG/basah-aida.jpg">Aida</div>
+        <div data-value="Balado" data-img="IMG/balado.jpg">Balado</div>
+        <div data-value="Jagung Manis" data-img="IMG/jagung.jpg">Jagung Manis</div>
+        <div data-value="Aida + Balado" data-img="IMG/aida-balado.jpg">Aida + Balado</div>
+        <div data-value="Aida + Jagung Manis" data-img="IMG/aida-jagung.jpg">Aida + Jagung Manis</div>
+        <div data-value="Balado + Jagung Manis" data-img="IMG/balado-jagung.jpg">Balado + Jagung Manis</div>
+        <div data-value="Aida + Balado + Jagung Manis" data-img="IMG/3mix.jpg">Aida + Balado + Jagung Manis</div>
+    </div>
+</div>
+
+
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                              <p class="price">Rp. 10,000</p>
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="btn quantity-min" onclick="changeQty('Makaroni Basah', -1)">-</button>
+                                <span id="qty-Makaroni Basah" class="fw-bold" style="min-width:30px; text-align: center">1</span>
+                                <button class="btn quantity-plus" onclick="changeQty('Makaroni Basah', 1)">+</button>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 mt-3">
+                            <button class="btn btn-pesan" onclick="pesanSekarang('Makaroni Basah')">Pesan Sekarang</button>
+                            <button class="btn btn-keranjang" onclick="tambahKeranjang('Makaroni Basah')">+ Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- OFFCANVAS -->
+<div class="offcanvas offcanvas-end" id="cartOffcanvas">
+    <div class="offcanvas-header bg-success text-white">
+        <h5 class="offcanvas-title">Keranjang (<span id="cart-total-items">0</span>)</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" id="cart-items">
+        <p class="text-center text-muted my-5">Keranjang kosong</p>
+    </div>
+    <div class="p-3 border-top">
+        <button class="btn btn-success w-100 btn-lg" onclick="checkoutSemua()">Pesan Semua via WA</button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const WA_NUMBER = "6287717780013";
+let keranjang = [];
+
+function changeQty(nama, delta) {
+    const span = document.getElementById('qty-' + nama);
+    let qty = parseInt(span.textContent);
+    qty = Math.max(1, qty + delta);
+    span.textContent = qty;
+}
+
+function rupiah(x) {
+    return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', minimumFractionDigits: 0 }).format(x);
+}
+
+function getVarian(nama) {
+    const id = "varian-" + nama.replace(/\s/g, "");
+    return document.querySelector(`#${id} .selected-text`).textContent;
+}
+
+
+function pesanSekarang(nama) {
+    const qty = parseInt(document.getElementById('qty-' + nama).textContent);
+    const varian = getVarian(nama);
+    const harga = parseInt(document.querySelector(`[onclick="pesanSekarang('${nama}')"]`).closest('.product-card').querySelector('.price').textContent.replace(/[^0-9]/g, ''));
+
+    const pesan = `*Pesanan Langsung*%0A%0AMenu: ${nama}%0AVarian: ${varian}%0AJumlah: ${qty} porsi%0ATotal: ${rupiah(harga * qty)}`;
+    window.open(`https://wa.me/${WA_NUMBER}?text=${pesan}`, '_blank');
+}
+
+function tambahKeranjang(nama) {
+    const qty = parseInt(document.getElementById('qty-' + nama).textContent);
+    const varian = getVarian(nama);
+    const harga = parseInt(document.querySelector(`[onclick="tambahKeranjang('${nama}')"]`).closest('.product-card').querySelector('.price').textContent.replace(/[^0-9]/g, ''));
+
+    const existing = keranjang.find(i => i.nama === nama && i.varian === varian);
+
+    if (existing) {
+        existing.qty += qty;
+        existing.total = existing.harga * existing.qty;
+    } else {
+        keranjang.push({ nama, varian, harga, qty, total: harga * qty });
+    }
+
+    updateKeranjang();
+    alert(`${nama} (${varian}) ×${qty} ditambahkan!`);
+}
+
+function updateKeranjang() {
+    const totalItems = keranjang.reduce((a, b) => a + b.qty, 0);
+    document.getElementById('cart-count').textContent = totalItems;
+    document.getElementById('cart-total-items').textContent = totalItems;
+
+    const container = document.getElementById('cart-items');
+    if (keranjang.length === 0) {
+        container.innerHTML = '<p class="text-center text-muted my-5">Keranjang kosong</p>';
+        return;
+    }
+
+    let html = '';
+    keranjang.forEach((item, i) => {
+        html += `
+            <div class="d-flex justify-content-between align-items-center border-bottom py-3">
+                <div>
+                    <h6>${item.nama}</h6>
+                    <small>Varian: ${item.varian}</small><br>
+                    <small>${item.qty} × ${rupiah(item.harga)}</small>
+                </div>
+                <div class="text-end">
+                    <strong>${rupiah(item.total)}</strong><br>
+                    <button class="btn btn-sm btn-danger mt-1" onclick="hapusItem(${i})">Hapus</button>
+                </div>
+            </div>`;
+    });
+
+    container.innerHTML = html;
+}
+
+function hapusItem(index) {
+    keranjang.splice(index, 1);
+    updateKeranjang();
+}
+
+function checkoutSemua() {
+    if (keranjang.length === 0) return alert('Keranjang kosong!');
+
+    let pesan = "*Pesanan dari Keranjang*%0A%0A";
+    let total = 0;
+
+    keranjang.forEach(item => {
+        pesan += `${item.nama} (${item.varian}) - ${item.qty} × ${rupiah(item.harga)} = ${rupiah(item.total)}%0A`;
+        total += item.total;
+    });
+
+    pesan += `%0ATotal: ${rupiah(total)}`;
+
+    window.open(`https://wa.me/${WA_NUMBER}?text=${pesan}`, '_blank');
+}
+
+// FIXED UNIVERSAL DROPDOWN + AUTO IMAGE SWITCH
+document.querySelectorAll(".custom-select").forEach(select => {
+    const selected = select.querySelector(".select-selected");
+    const selectedText = select.querySelector(".selected-text");
+    const items = select.querySelector(".select-items");
+
+    selected.addEventListener("click", () => {
+        items.classList.toggle("show");
+        selected.classList.toggle("active");
+    });
+
+    items.querySelectorAll("div").forEach(option => {
+        option.addEventListener("click", () => {
+
+            const rasa = option.dataset.value;
+            const gambar = option.dataset.img;
+
+            selectedText.textContent = rasa;
+
+            // gunakan ID: varian-MakaroniKering → img-MakaroniKering
+            const productName = select.id.replace("varian-", "");
+            const imgTarget = document.getElementById("img-" + productName);
+
+            if (gambar && imgTarget) {
+                imgTarget.src = gambar;
+            }
+
+            items.classList.remove("show");
+            selected.classList.remove("active");
+        });
+    });
+
+    // close when click outside
+    document.addEventListener("click", e => {
+        if (!select.contains(e.target)) {
+            items.classList.remove("show");
+            selected.classList.remove("active");
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>

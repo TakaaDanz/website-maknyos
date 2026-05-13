@@ -1,0 +1,466 @@
+:root{
+    --primary-color: #D4821A;
+    --secondary-color: #F5C842;
+    --dark-color: #1A0A00;
+    --background-color: #FEF4E4 ;
+    --text-primary-color: #5C2F00;
+    --text-secondary-color: #9A7B60;
+    --whatsapp-CTA: #25D366;
+    --surface: #E8EEF0;
+}
+
+
+.logo img{
+    width: 42px;
+    height: 42px;
+}
+
+.logo h1{
+    font-size:24px;
+    font-weight: 700;
+    font-family: "Fredoka one", sans-serif;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 16px;  
+}
+
+.container{
+    width: 100%;
+    margin: 0px;
+}
+
+.top-bar{
+    background-color: var(--dark-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     padding: 9px 26px ;    
+}
+
+.navbar{
+    background-color: transparent;
+    padding: 9px 26px ;    
+}
+
+.nav-item a{
+  color: var(--text-primary-color);
+  font-weight: 600;
+  font-size: 14px;
+  font-family: "Nunito", sans-serif;
+}
+
+.order{
+    display:flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.order a{
+    background-color: var(--primary-color);
+    font-family: "Nunito", sans-serif;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 11px;
+    border-radius: 8px;
+    font-weight: 600;         
+}
+.cart{
+   background-color: var(--surface);
+   border-radius: 50%;
+   position: relative;
+   padding: 10px 10px;
+   width: 38px;
+   height: 38px;
+}
+
+.cart img{
+    width: 18px;
+    height: 18px;
+    justify-content: center;
+     display: flex;
+     align-items: center;
+}
+
+.badge{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    padding: 3px 3px;
+    width: 16px;
+    height: 16px;
+    color: #fff;
+    font-size: 10px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 500;
+     
+}
+
+
+.collapse{
+    justify-content: space-between;
+}
+
+.hero{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("hero-bg.jpg");   
+    background-size: cover;
+    background-position: center;
+     
+}
+
+.banner{
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 26px;
+   margin-top: 100px;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    gap:27px;
+
+}
+
+.button-primary{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.button-secondary{
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.hero-description{
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+   margin: 0 auto;
+    color: #fff;
+    width: 624px;
+    font-size: 16px;
+}
+
+.hero-title{
+    font-family: "Playfair", serif;
+    font-weight: 700;
+    color: #fff;
+    font-size: 86px;
+    width: 855px;
+    margin: 0 auto;
+}
+
+.about{
+    background-color: var(--background-color);
+}
+
+.subtitle-about{
+    font-size: 26px;
+    font-weight: 700;
+    font-family: "Playfair", serif;
+    color: var(--primary-color);
+    text-align: center;
+
+}
+
+.subtitle2-about{
+    font-size: 42px;
+    width: 354px;
+    font-weight: 700;
+    font-family: "Playfair", serif;
+    color: var(--primary-color);
+    text-align: center;
+
+}
+
+.card-perkenalan{
+    background-color: var(--dark-color);
+    border-radius: 16px;
+    padding: 40px 32px ;
+    width: 500px;
+    height: 250px;
+}
+
+.card-perkenalan h2{
+    font-family: "Nunito",sans-serif;
+    font-weight: 600;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 33px ;
+}
+
+.card-perkenalan p{
+    font-family: "Nunito",sans-serif;
+    font-weight: 400;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+.card-visi h2{
+    font-family: "Nunito",sans-serif;
+    font-weight: 600;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 33px ;
+}
+
+.card-visi p{
+    font-family: "Nunito",sans-serif;
+    font-weight: 400;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+.card-visi{
+    background-color: var(--dark-color);
+    border-radius: 16px;
+    padding: 40px 32px ;
+    width: 500px;
+    height: 250px;
+}
+
+.card-about{
+    padding: 40px 26px ;
+      display: flex;
+    flex-direction: column;
+    gap: 26px;
+    align-items: center;
+     
+    
+}
+
+.card-keunggulan{
+   display: flex;
+   gap: 40px;
+}
+
+
+.card-keunggulan1{
+   display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+
+.card-keunggulan1 img{
+  width: 76px;
+  height: 76px;
+    
+}
+
+
+.card-keunggulan1 h2{
+  font-family: "Nunito",sans-serif;
+    font-weight: 700;
+    color: #000000;
+    font-size: 18px;
+    
+}
+
+.card-keunggulan1 p{
+  font-family: "Nunito",sans-serif;
+    font-weight: 500;
+    color: #000000;
+    font-size: 14px;
+    
+    
+}
+
+.header-cart{
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+
+.body-cart{
+    background-color: var(--background-color);
+
+}
+
+.border-top{
+    background-color: var(--secondary-color);
+}
+
+.btn-cart{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* CUSTOM DROPDOWN */
+.custom-select {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.select-selected {
+    background: #F7F8FA;
+    border: 1px solid #E0E3EB;
+    border-radius: 6px;
+    padding: 10px 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.select-selected .arrow-icon {
+    width: 14px;
+    transition: transform 0.25s ease;
+}
+
+.select-selected.active .arrow-icon {
+    transform: rotate(180deg);
+}
+
+.select-items {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border: 1px solid #E0E3EB;
+    border-radius: 8px;
+    margin-top: 4px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: none;
+    z-index: 100;
+
+    /* Tambahan biar bisa scroll */
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card-content h3{
+    font-family: "Playfair", serif;
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.selected-text{
+    font-family: "Nunito", sans-serif;
+    font-weight: 500;
+    color: var(--text-secondary-color);
+    font-size: 14px;
+}
+
+.select-items.show {
+    display: block;
+}
+
+.select-items div {
+    padding: 10px 14px;
+    cursor: pointer;
+    color: #071E49;
+    transition: 0.2s;
+    border-radius: 6px;
+}
+
+.select-items div:hover {
+    background: #EAF2FF;
+    color: #012A5E;
+}
+
+.action-button{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 33px;
+}
+
+.btn-pesan{
+    background-color: var(--whatsapp-CTA);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600; 
+}
+
+.btn-keranjang{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600; 
+}
+
+.price{
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    color: var(--text-primary-color);
+    font-size: 18px;
+}
+
+.quantity-min{
+    background-color: #E20A07;
+    border: none;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.quantity-plus{
+    background-color: var(--dark-color);
+    border: none;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+}
+
+.added-product{
+    background-color: var(--background-color);
+    
+}
+
+.product-card{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 16px;
+}
